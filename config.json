@@ -3,7 +3,7 @@
   "interstitialEvery": 3,
   "interstitialMinGapSec": 90,
   "firstInterstitialLevel": 3,
-  "latestVersionCode": 5,
+  "latestVersionCode": 4,
   "forceUpdate": false,
   "updateMessage": "New levels and bug fixes are available. Please update!"
 }
